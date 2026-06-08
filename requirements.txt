@@ -1,0 +1,8 @@
+streamlit
+opencv-python
+torch
+torchvision
+transformers
+plotly
+Pillow
+numpy
